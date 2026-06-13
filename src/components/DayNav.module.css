@@ -1,0 +1,124 @@
+.nav_container {
+  background: var(--navy);
+  display: flex;
+  align-items: stretch;
+  padding: 0.5rem 0;
+  --visible-count: 7;
+}
+
+@media (max-width: 640px) {
+  .nav_container {
+    --visible-count: 3;
+  }
+}
+
+@media (max-width: 400px) {
+  .nav_container {
+    --visible-count: 2;
+  }
+}
+
+.arrow_button {
+  background: none;
+  border: none;
+  color: var(--white);
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  transition: background 0.15s, color 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 7px;
+  align-self: center;
+  margin: 0 0.5rem;
+}
+
+.arrow_button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.arrow_button:not(:disabled):hover {
+  background: var(--white);
+  color: var(--navy);
+}
+
+.arrow_button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: -2px;
+}
+
+.days_viewport {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+.days_strip {
+  display: flex;
+  will-change: transform;
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.day_button {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  flex-shrink: 0;
+  transition: background 0.15s;
+  border-bottom: 3px solid transparent;
+  box-sizing: border-box;
+}
+
+.day_button:hover:not(.day_button_active) {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+}
+
+.day_button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: -2px;
+}
+
+.day_button_active {
+  background: var(--white);
+  color: var(--navy);
+  border-radius: 6px;
+}
+
+.day_name {
+  font-size: clamp(0.7rem, calc(12vw / var(--visible-count)), 1.35rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.day_button_active .day_name {
+  text-decoration: none;
+}
+
+.day_date {
+  font-size: clamp(0.55rem, calc(6vw / var(--visible-count)), 0.8rem);
+  font-weight: 200;
+  padding-top: 5px;
+  white-space: nowrap;
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+
+@media (max-width: 640px) {
+  .day_button {
+    padding: 0.75rem 0.85rem;
+  }
+
+  .arrow_button {
+    margin: 0 0.25rem;
+  }
+}

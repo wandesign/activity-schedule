@@ -1,0 +1,59 @@
+.filters_container {
+  background: var(--white);
+  padding:0;
+}
+
+.activity_count {
+  font-size: 0.95rem;
+  color: var(--navy);
+  background-color: rgba(26, 58, 107, 0.1);
+  margin-bottom: 0.85rem;
+  padding: 1rem 2rem;
+}
+
+.activity_count strong {
+  font-weight: 600;
+}
+
+.dropdown_group {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+   padding: 1rem 2rem;
+}
+
+.filter_select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: var(--white) url("data:image/svg+xml,%3Csvg width='13' height='8' viewBox='0 0 13 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0.117813 1.0297L0.190937 1.11725L5.71594 7.64148C5.90281 7.86243 6.18312 8 6.49594 8C6.80875 8 7.08906 7.85826 7.27594 7.64148L12.7969 1.12976L12.8903 1.02137C12.9594 0.917144 13 0.792079 13 0.658677C13 0.295988 12.6994 0 12.3256 0H0.674375C0.300625 0 0 0.295988 0 0.658677C0 0.796248 0.0446876 0.925482 0.117813 1.0297Z' fill='black'/%3E%3C/svg%3E") no-repeat right 0.85rem center;
+  border: 1.5px solid #6b7280;
+  border-radius: 6px;
+  padding: 0.5rem 2.5rem 0.5rem 0.85rem;
+  font-size: 0.875rem;
+  color: var(--text-dark);
+  cursor: pointer;
+  min-width: 200px;
+  transition: border-color 0.15s;
+}
+
+.filter_select:hover {
+  border-color: var(--navy);
+}
+
+.filter_select:focus {
+  outline: 2px solid var(--navy);
+  outline-offset: 0;
+  border-color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(26, 58, 107, 0.2);
+}
+
+@media (max-width: 480px) {
+  .filter_select {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .dropdown_group {
+    flex-direction: column;
+  }
+}

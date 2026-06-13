@@ -1,0 +1,29 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --navy: #114490;
+  --navy-dark: #142d56;
+  --teal-light: #D1F9F3;
+  --pink: #F9D1D2;
+  --gray-border: #F9FAFB;
+  --gray-bg: #F9FAFB;
+  --gray-label: #4b5563;
+  --text-dark: #1a1a2e;
+  --white: #ffffff;
+  font-size: 14px;
+}
+
+body {
+  font-family: 'Nunito Sans', Arial, sans-serif;
+  background: var(--gray-bg);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
